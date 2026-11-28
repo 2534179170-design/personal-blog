@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-11-28T00:03:52.856Z",
+  "updatedAt": "2026-11-28T16:54:38.618Z",
   "events": [
+    {
+      "id": "collection-665390-1795881955000",
+      "action": "在看",
+      "title": "冰之城墙 第二季",
+      "detail": "已看 9 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
+      "url": "https://chii.in/subject/665390",
+      "createdAt": "2026-11-28T16:05:55.000Z"
+    },
+    {
+      "id": 74911566,
+      "action": "追番进度",
+      "title": "冰之城墙 第二季",
+      "detail": "第 23 话 · 故障",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e4/41/665390_UCHPM.jpg",
+      "url": "https://chii.in/subject/665390",
+      "createdAt": "2026-11-28T16:05:55.000Z"
+    },
+    {
+      "id": "collection-622288-1795880297000",
+      "action": "在看",
+      "title": "FX战士久留美",
+      "detail": "已看 9 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg",
+      "url": "https://chii.in/subject/622288",
+      "createdAt": "2026-11-28T15:38:17.000Z"
+    },
+    {
+      "id": 74910254,
+      "action": "追番进度",
+      "title": "FX战士久留美",
+      "detail": "第 9 话 · 就照利率上限算喔",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/d3/99/622288_nmbC3.jpg",
+      "url": "https://chii.in/subject/622288",
+      "createdAt": "2026-11-28T15:38:17.000Z"
+    },
     {
       "id": "collection-568244-1795795998000",
       "action": "在看",
@@ -36,42 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/ab/4f/639938_2JKQ7.jpg",
       "url": "https://chii.in/subject/639938",
       "createdAt": "2026-11-27T15:39:53.000Z"
-    },
-    {
-      "id": 74837544,
-      "action": "在看",
-      "title": "愚者之夜",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-11-26T04:53:33.000Z"
-    },
-    {
-      "id": 74834037,
-      "action": "收藏目录",
-      "title": "宫豚的自我修养",
-      "detail": "",
-      "cover": "",
-      "url": "https://chii.in/index/106383",
-      "createdAt": "2026-11-26T00:30:11.000Z"
-    },
-    {
-      "id": "collection-734326-1795620181000",
-      "action": "想看",
-      "title": "ファンたじっくプリキュア！",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/81/3e/734326_BQ664.jpg",
-      "url": "https://chii.in/subject/734326",
-      "createdAt": "2026-11-25T15:23:01.000Z"
-    },
-    {
-      "id": "collection-584847-1795618695000",
-      "action": "在看",
-      "title": "弹珠汽水瓶里的千岁同学 第2部分",
-      "detail": "已看 7 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/83/49/584847_5nM0F.jpg",
-      "url": "https://chii.in/subject/584847",
-      "createdAt": "2026-11-25T14:58:15.000Z"
     }
   ]
 }
