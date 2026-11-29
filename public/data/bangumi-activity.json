@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-11-28T16:54:38.618Z",
+  "updatedAt": "2026-11-29T13:26:58.360Z",
   "events": [
+    {
+      "id": "collection-523842-1795950310000",
+      "action": "想看",
+      "title": "失忆投捕 第二季",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/58/4d/523842_X0fAa.jpg",
+      "url": "https://chii.in/subject/523842",
+      "createdAt": "2026-11-29T11:05:10.000Z"
+    },
+    {
+      "id": "collection-735108-1795949919000",
+      "action": "想看",
+      "title": "海猫鸣泣之时 新作",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e7/4f/735108_10mK6.jpg",
+      "url": "https://chii.in/subject/735108",
+      "createdAt": "2026-11-29T10:58:39.000Z"
+    },
     {
       "id": "collection-665390-1795881955000",
       "action": "在看",
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/55/e2/568244_e64dA.jpg",
       "url": "https://chii.in/subject/568244",
       "createdAt": "2026-11-27T16:13:18.000Z"
-    },
-    {
-      "id": "collection-639938-1795793993000",
-      "action": "在看",
-      "title": "飙马野郎 JOJO的奇妙冒险 第二&第三赛段",
-      "detail": "已看 10 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/ab/4f/639938_2JKQ7.jpg",
-      "url": "https://chii.in/subject/639938",
-      "createdAt": "2026-11-27T15:39:53.000Z"
-    },
-    {
-      "id": 74878119,
-      "action": "追番进度",
-      "title": "飙马野郎 JOJO的奇妙冒险 第二&第三赛段",
-      "detail": "第 11 话 · 骇人恶兽 其三",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/ab/4f/639938_2JKQ7.jpg",
-      "url": "https://chii.in/subject/639938",
-      "createdAt": "2026-11-27T15:39:53.000Z"
     }
   ]
 }
