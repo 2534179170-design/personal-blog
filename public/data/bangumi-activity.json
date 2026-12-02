@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-01T02:11:33.176Z",
+  "updatedAt": "2026-12-02T21:39:16.239Z",
   "events": [
+    {
+      "id": "collection-584847-1796225402000",
+      "action": "在看",
+      "title": "弹珠汽水瓶里的千岁同学 第2部分",
+      "detail": "已看 8 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/83/49/584847_5nM0F.jpg",
+      "url": "https://chii.in/subject/584847",
+      "createdAt": "2026-12-02T15:30:02.000Z"
+    },
+    {
+      "id": 75047476,
+      "action": "追番进度",
+      "title": "弹珠汽水瓶里的千岁同学 第2部分",
+      "detail": "第 21 话 · 点燃心中的火焰",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/83/49/584847_5nM0F.jpg",
+      "url": "https://chii.in/subject/584847",
+      "createdAt": "2026-12-02T15:30:02.000Z"
+    },
     {
       "id": "collection-735431-1796052143000",
       "action": "看过",
       "title": "常青",
-      "detail": "我的评分 5/10",
+      "detail": "我的评分 4/10",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a1/ec/735431_i2yW5.jpg",
       "url": "https://chii.in/subject/735431",
       "createdAt": "2026-11-30T15:22:23.000Z"
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/58/4d/523842_X0fAa.jpg",
       "url": "https://chii.in/subject/523842",
       "createdAt": "2026-11-29T11:05:10.000Z"
-    },
-    {
-      "id": "collection-735108-1795949919000",
-      "action": "想看",
-      "title": "海猫鸣泣之时 新作",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e7/4f/735108_0Qzgy.jpg",
-      "url": "https://chii.in/subject/735108",
-      "createdAt": "2026-11-29T10:58:39.000Z"
-    },
-    {
-      "id": "collection-665390-1795881955000",
-      "action": "在看",
-      "title": "冰之城墙 第二季",
-      "detail": "已看 9 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
-      "url": "https://chii.in/subject/665390",
-      "createdAt": "2026-11-28T16:05:55.000Z"
     }
   ]
 }
