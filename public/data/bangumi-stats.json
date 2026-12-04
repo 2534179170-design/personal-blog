@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-02T21:39:17.264Z",
+  "updatedAt": "2026-12-04T01:08:48.343Z",
   "groups": {
     "all": {
-      "total": 1551,
+      "total": 1552,
       "completed": 1181,
       "states": {
-        "want": 324,
+        "want": 325,
         "completed": 1181,
         "doing": 29,
         "onHold": 4,
@@ -56,10 +56,10 @@
       ]
     },
     "anime": {
-      "total": 1311,
+      "total": 1312,
       "completed": 1044,
       "states": {
-        "want": 237,
+        "want": 238,
         "completed": 1044,
         "doing": 13,
         "onHold": 4,
