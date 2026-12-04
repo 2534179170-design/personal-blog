@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-04T01:08:47.314Z",
+  "updatedAt": "2026-12-04T23:16:32.979Z",
   "events": [
+    {
+      "id": "collection-568244-1796397922000",
+      "action": "在看",
+      "title": "药屋少女的呢喃 第三季",
+      "detail": "已看 10 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/55/e2/568244_e64dA.jpg",
+      "url": "https://chii.in/subject/568244",
+      "createdAt": "2026-12-04T15:25:22.000Z"
+    },
+    {
+      "id": 75108046,
+      "action": "追番进度",
+      "title": "药屋少女的呢喃 第三季",
+      "detail": "第 58 话 · 西都",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/55/e2/568244_e64dA.jpg",
+      "url": "https://chii.in/subject/568244",
+      "createdAt": "2026-12-04T15:25:22.000Z"
+    },
+    {
+      "id": "collection-639938-1796395811000",
+      "action": "看过",
+      "title": "飙马野郎 JOJO的奇妙冒险 第二&第三赛段",
+      "detail": "已看 11 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/ab/4f/639938_2JKQ7.jpg",
+      "url": "https://chii.in/subject/639938",
+      "createdAt": "2026-12-04T14:50:11.000Z"
+    },
+    {
+      "id": 75106847,
+      "action": "追番进度",
+      "title": "飙马野郎 JOJO的奇妙冒险 第二&第三赛段",
+      "detail": "第 12 话 · 第三赛段终点：卡农城",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/ab/4f/639938_2JKQ7.jpg",
+      "url": "https://chii.in/subject/639938",
+      "createdAt": "2026-12-04T14:50:07.000Z"
+    },
     {
       "id": "collection-617273-1796311960000",
       "action": "在看",
@@ -36,42 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/44/ed/634210_O7aNK.jpg",
       "url": "https://chii.in/subject/634210",
       "createdAt": "2026-12-03T15:23:37.000Z"
-    },
-    {
-      "id": "collection-622288-1796310839000",
-      "action": "在看",
-      "title": "FX战士久留美",
-      "detail": "已看 10 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg",
-      "url": "https://chii.in/subject/622288",
-      "createdAt": "2026-12-03T15:13:59.000Z"
-    },
-    {
-      "id": 75082234,
-      "action": "追番进度",
-      "title": "FX战士久留美",
-      "detail": "第 10 话 · 难道，这里就是顶点？",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/d3/99/622288_nmbC3.jpg",
-      "url": "https://chii.in/subject/622288",
-      "createdAt": "2026-12-03T15:13:59.000Z"
-    },
-    {
-      "id": "collection-736306-1796278537000",
-      "action": "想看",
-      "title": "超能力魔美",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/ad/c8/736306_671oc.jpg",
-      "url": "https://chii.in/subject/736306",
-      "createdAt": "2026-12-03T06:15:37.000Z"
-    },
-    {
-      "id": "collection-584847-1796225402000",
-      "action": "在看",
-      "title": "弹珠汽水瓶里的千岁同学 第2部分",
-      "detail": "已看 8 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/83/49/584847_5nM0F.jpg",
-      "url": "https://chii.in/subject/584847",
-      "createdAt": "2026-12-02T15:30:02.000Z"
     }
   ]
 }
