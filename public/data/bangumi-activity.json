@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-06T13:33:12.278Z",
+  "updatedAt": "2026-12-06T22:48:29.603Z",
   "events": [
+    {
+      "id": "collection-554779-1796567026000",
+      "action": "在看",
+      "title": "学生会也有洞！",
+      "detail": "已看 9 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg",
+      "url": "https://chii.in/subject/554779",
+      "createdAt": "2026-12-06T14:23:46.000Z"
+    },
+    {
+      "id": 75170679,
+      "action": "追番进度",
+      "title": "学生会也有洞！",
+      "detail": "第 9 话 · 驹絽与动物园／有栖上空游仙境",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/17/c7/554779_oPitO.jpg",
+      "url": "https://chii.in/subject/554779",
+      "createdAt": "2026-12-06T14:23:46.000Z"
+    },
     {
       "id": "collection-548156-1796562350000",
       "action": "在看",
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/60/14/617273_dhFwZ.jpg",
       "url": "https://chii.in/subject/617273",
       "createdAt": "2026-12-05T15:18:01.000Z"
-    },
-    {
-      "id": "collection-621939-1796481024000",
-      "action": "想看",
-      "title": "剧场版 金牌得主",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/96/d3/621939_3J42C.jpg",
-      "url": "https://chii.in/subject/621939",
-      "createdAt": "2026-12-05T14:30:24.000Z"
-    },
-    {
-      "id": "collection-567936-1796481004000",
-      "action": "想看",
-      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/2d/00/567936_vPsvZ.jpg",
-      "url": "https://chii.in/subject/567936",
-      "createdAt": "2026-12-05T14:30:04.000Z"
     }
   ]
 }
