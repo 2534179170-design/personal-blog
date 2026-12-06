@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-04T23:16:34.135Z",
+  "updatedAt": "2026-12-06T13:33:13.799Z",
   "groups": {
     "all": {
-      "total": 1552,
+      "total": 1564,
       "completed": 1182,
       "states": {
-        "want": 325,
+        "want": 337,
         "completed": 1182,
         "doing": 28,
         "onHold": 4,
         "dropped": 13
       },
-      "completionRate": 76.2,
+      "completionRate": 75.6,
       "average": 6.1,
       "deviation": 1.51,
       "rated": 994,
@@ -56,16 +56,16 @@
       ]
     },
     "anime": {
-      "total": 1312,
+      "total": 1324,
       "completed": 1045,
       "states": {
-        "want": 238,
+        "want": 250,
         "completed": 1045,
         "doing": 12,
         "onHold": 4,
         "dropped": 13
       },
-      "completionRate": 79.6,
+      "completionRate": 78.9,
       "average": 5.99,
       "deviation": 1.49,
       "rated": 897,
