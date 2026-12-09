@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-06T13:33:13.799Z",
+  "updatedAt": "2026-12-09T17:56:43.432Z",
   "groups": {
     "all": {
-      "total": 1564,
+      "total": 1565,
       "completed": 1182,
       "states": {
-        "want": 337,
+        "want": 338,
         "completed": 1182,
         "doing": 28,
         "onHold": 4,
         "dropped": 13
       },
-      "completionRate": 75.6,
+      "completionRate": 75.5,
       "average": 6.1,
       "deviation": 1.51,
       "rated": 994,
@@ -110,16 +110,16 @@
       ]
     },
     "real": {
-      "total": 12,
+      "total": 13,
       "completed": 12,
       "states": {
-        "want": 0,
+        "want": 1,
         "completed": 12,
         "doing": 0,
         "onHold": 0,
         "dropped": 0
       },
-      "completionRate": 100,
+      "completionRate": 92.3,
       "average": 0,
       "deviation": 0,
       "rated": 0,

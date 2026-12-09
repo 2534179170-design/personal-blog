@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-09T01:52:27.229Z",
+  "updatedAt": "2026-12-09T17:56:41.946Z",
   "events": [
+    {
+      "id": "collection-584847-1796829484000",
+      "action": "在看",
+      "title": "弹珠汽水瓶里的千岁同学 第2部分",
+      "detail": "已看 9 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/83/49/584847_5nM0F.jpg",
+      "url": "https://chii.in/subject/584847",
+      "createdAt": "2026-12-09T15:18:04.000Z"
+    },
+    {
+      "id": 75262108,
+      "action": "追番进度",
+      "title": "弹珠汽水瓶里的千岁同学 第2部分",
+      "detail": "第 22 话 · 那个夏天的遗失物",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/83/49/584847_5nM0F.jpg",
+      "url": "https://chii.in/subject/584847",
+      "createdAt": "2026-12-09T15:18:04.000Z"
+    },
+    {
+      "id": 75250874,
+      "action": "想看",
+      "title": "白箱",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/25/0b/737769_q0Acg.jpg",
+      "url": "https://chii.in/subject/737769",
+      "createdAt": "2026-12-09T08:07:47.000Z"
+    },
     {
       "id": "collection-665390-1796744718000",
       "action": "在看",
@@ -45,33 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg",
       "url": "https://chii.in/subject/554779",
       "createdAt": "2026-12-06T14:23:46.000Z"
-    },
-    {
-      "id": 75170679,
-      "action": "追番进度",
-      "title": "学生会也有洞！",
-      "detail": "第 9 话 · 驹絽与动物园／有栖上空游仙境",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/17/c7/554779_oPitO.jpg",
-      "url": "https://chii.in/subject/554779",
-      "createdAt": "2026-12-06T14:23:46.000Z"
-    },
-    {
-      "id": "collection-548156-1796562350000",
-      "action": "在看",
-      "title": "青之箱 第二季",
-      "detail": "已看 9 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/f1/6c/548156_L3fC6.jpg",
-      "url": "https://chii.in/subject/548156",
-      "createdAt": "2026-12-06T13:05:50.000Z"
-    },
-    {
-      "id": 75167608,
-      "action": "追番进度",
-      "title": "青之箱 第二季",
-      "detail": "第 34 话 · 保密吧",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f1/6c/548156_L3fC6.jpg",
-      "url": "https://chii.in/subject/548156",
-      "createdAt": "2026-12-06T13:05:50.000Z"
     }
   ]
 }
