@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-09T17:56:41.946Z",
+  "updatedAt": "2026-12-11T05:54:53.609Z",
   "events": [
+    {
+      "id": "collection-622288-1796915834000",
+      "action": "在看",
+      "title": "FX战士久留美",
+      "detail": "已看 11 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg",
+      "url": "https://chii.in/subject/622288",
+      "createdAt": "2026-12-10T15:17:14.000Z"
+    },
+    {
+      "id": 75290388,
+      "action": "追番进度",
+      "title": "FX战士久留美",
+      "detail": "第 11 话 · 全部都得自己负责吧~",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/d3/99/622288_nmbC3.jpg",
+      "url": "https://chii.in/subject/622288",
+      "createdAt": "2026-12-10T15:17:14.000Z"
+    },
     {
       "id": "collection-584847-1796829484000",
       "action": "在看",
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/44/ed/634210_O7aNK.jpg",
       "url": "https://chii.in/subject/634210",
       "createdAt": "2026-12-07T15:15:26.000Z"
-    },
-    {
-      "id": 75204801,
-      "action": "追番进度",
-      "title": "魔法姐妹露露特莉莉 第2部分",
-      "detail": "第 22 话 · 镜子的对面",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/44/ed/634210_O7aNK.jpg",
-      "url": "https://chii.in/subject/634210",
-      "createdAt": "2026-12-07T15:15:26.000Z"
-    },
-    {
-      "id": "collection-554779-1796567026000",
-      "action": "在看",
-      "title": "学生会也有洞！",
-      "detail": "已看 9 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg",
-      "url": "https://chii.in/subject/554779",
-      "createdAt": "2026-12-06T14:23:46.000Z"
     }
   ]
 }
