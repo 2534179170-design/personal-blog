@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-11T05:54:53.609Z",
+  "updatedAt": "2026-12-12T01:32:59.768Z",
   "events": [
+    {
+      "id": "collection-665390-1797001751000",
+      "action": "在看",
+      "title": "冰之城墙 第二季",
+      "detail": "已看 11 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
+      "url": "https://chii.in/subject/665390",
+      "createdAt": "2026-12-11T15:09:11.000Z"
+    },
+    {
+      "id": 75315636,
+      "action": "追番进度",
+      "title": "冰之城墙 第二季",
+      "detail": "第 25 话 · 週末",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e4/41/665390_UCHPM.jpg",
+      "url": "https://chii.in/subject/665390",
+      "createdAt": "2026-12-11T15:09:11.000Z"
+    },
     {
       "id": "collection-622288-1796915834000",
       "action": "在看",
@@ -47,15 +65,6 @@
       "createdAt": "2026-12-09T08:07:47.000Z"
     },
     {
-      "id": "collection-665390-1796744718000",
-      "action": "在看",
-      "title": "冰之城墙 第二季",
-      "detail": "已看 10 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
-      "url": "https://chii.in/subject/665390",
-      "createdAt": "2026-12-08T15:45:18.000Z"
-    },
-    {
       "id": 75235687,
       "action": "追番进度",
       "title": "冰之城墙 第二季",
@@ -63,15 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e4/41/665390_UCHPM.jpg",
       "url": "https://chii.in/subject/665390",
       "createdAt": "2026-12-08T15:45:18.000Z"
-    },
-    {
-      "id": "collection-634210-1796656526000",
-      "action": "在看",
-      "title": "魔法姐妹露露特莉莉 第2部分",
-      "detail": "已看 10 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/44/ed/634210_O7aNK.jpg",
-      "url": "https://chii.in/subject/634210",
-      "createdAt": "2026-12-07T15:15:26.000Z"
     }
   ]
 }
