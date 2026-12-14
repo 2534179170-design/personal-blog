@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-12T19:42:12.660Z",
+  "updatedAt": "2026-12-14T03:47:58.072Z",
   "events": [
+    {
+      "id": "collection-554779-1797173690000",
+      "action": "在看",
+      "title": "学生会也有洞！",
+      "detail": "已看 10 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg",
+      "url": "https://chii.in/subject/554779",
+      "createdAt": "2026-12-13T14:54:50.000Z"
+    },
+    {
+      "id": 75381539,
+      "action": "追番进度",
+      "title": "学生会也有洞！",
+      "detail": "第 10 话 · 驹絽与拉麵／驹絽的初次打工／寿子的真心话",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/17/c7/554779_oPitO.jpg",
+      "url": "https://chii.in/subject/554779",
+      "createdAt": "2026-12-13T14:54:50.000Z"
+    },
     {
       "id": "collection-568244-1797092596000",
       "action": "在看",
@@ -24,7 +42,7 @@
       "action": "想看",
       "title": "普通轻音社",
       "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/4e/66/738711_pT87I.jpg",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/4e/66/738711_3nLu1.jpg",
       "url": "https://chii.in/subject/738711",
       "createdAt": "2026-12-12T14:25:52.000Z"
     },
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg",
       "url": "https://chii.in/subject/622288",
       "createdAt": "2026-12-10T15:17:14.000Z"
-    },
-    {
-      "id": 75290388,
-      "action": "追番进度",
-      "title": "FX战士久留美",
-      "detail": "第 11 话 · 全部都得自己负责吧~",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/d3/99/622288_nmbC3.jpg",
-      "url": "https://chii.in/subject/622288",
-      "createdAt": "2026-12-10T15:17:14.000Z"
-    },
-    {
-      "id": "collection-584847-1796829484000",
-      "action": "在看",
-      "title": "弹珠汽水瓶里的千岁同学 第2部分",
-      "detail": "已看 9 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/83/49/584847_5nM0F.jpg",
-      "url": "https://chii.in/subject/584847",
-      "createdAt": "2026-12-09T15:18:04.000Z"
     }
   ]
 }
