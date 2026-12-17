@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-14T03:47:58.072Z",
+  "updatedAt": "2026-12-17T15:06:58.483Z",
   "events": [
+    {
+      "id": "collection-739826-1797512062000",
+      "action": "想看",
+      "title": "星旅少年",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/93/0a/739826_51688.jpg",
+      "url": "https://chii.in/subject/739826",
+      "createdAt": "2026-12-17T12:54:22.000Z"
+    },
+    {
+      "id": "collection-739776-1797487010000",
+      "action": "想看",
+      "title": "窗",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/df/e8/739776_EG935.jpg",
+      "url": "https://chii.in/subject/739776",
+      "createdAt": "2026-12-17T05:56:50.000Z"
+    },
     {
       "id": "collection-554779-1797173690000",
       "action": "在看",
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
       "url": "https://chii.in/subject/665390",
       "createdAt": "2026-12-11T15:09:11.000Z"
-    },
-    {
-      "id": 75315636,
-      "action": "追番进度",
-      "title": "冰之城墙 第二季",
-      "detail": "第 25 话 · 週末",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e4/41/665390_UCHPM.jpg",
-      "url": "https://chii.in/subject/665390",
-      "createdAt": "2026-12-11T15:09:11.000Z"
-    },
-    {
-      "id": "collection-622288-1796915834000",
-      "action": "在看",
-      "title": "FX战士久留美",
-      "detail": "已看 11 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg",
-      "url": "https://chii.in/subject/622288",
-      "createdAt": "2026-12-10T15:17:14.000Z"
     }
   ]
 }
