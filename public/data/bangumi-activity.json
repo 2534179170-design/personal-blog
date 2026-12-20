@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-20T14:35:13.489Z",
+  "updatedAt": "2026-12-20T20:06:36.760Z",
   "events": [
+    {
+      "id": "collection-634210-1797781221000",
+      "action": "看过",
+      "title": "魔法姐妹露露特莉莉 第2部分",
+      "detail": "已看 12 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/44/ed/634210_O7aNK.jpg",
+      "url": "https://chii.in/subject/634210",
+      "createdAt": "2026-12-20T15:40:21.000Z"
+    },
+    {
+      "id": 75602753,
+      "action": "追番进度",
+      "title": "魔法姐妹露露特莉莉 第2部分",
+      "detail": "更新了 12 话",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/44/ed/634210_O7aNK.jpg",
+      "url": "https://chii.in/subject/634210",
+      "createdAt": "2026-12-20T15:39:54.000Z"
+    },
     {
       "id": "collection-622288-1797775155000",
       "action": "看过",
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg",
       "url": "https://chii.in/subject/554779",
       "createdAt": "2026-12-13T14:54:50.000Z"
-    },
-    {
-      "id": 75381539,
-      "action": "追番进度",
-      "title": "学生会也有洞！",
-      "detail": "第 10 话 · 驹絽与拉麵／驹絽的初次打工／寿子的真心话",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/17/c7/554779_oPitO.jpg",
-      "url": "https://chii.in/subject/554779",
-      "createdAt": "2026-12-13T14:54:50.000Z"
-    },
-    {
-      "id": 75347680,
-      "action": "追番进度",
-      "title": "药屋少女的呢喃 第三季",
-      "detail": "第 59 话 · 宴会",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/55/e2/568244_e64dA.jpg",
-      "url": "https://chii.in/subject/568244",
-      "createdAt": "2026-12-12T16:23:16.000Z"
     }
   ]
 }
