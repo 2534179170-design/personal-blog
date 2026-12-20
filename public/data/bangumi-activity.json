@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-19T14:14:09.383Z",
+  "updatedAt": "2026-12-20T14:35:13.489Z",
   "events": [
+    {
+      "id": "collection-622288-1797775155000",
+      "action": "看过",
+      "title": "FX战士久留美",
+      "detail": "已看 11 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg",
+      "url": "https://chii.in/subject/622288",
+      "createdAt": "2026-12-20T13:59:15.000Z"
+    },
+    {
+      "id": "collection-568244-1797773148000",
+      "action": "看过",
+      "title": "药屋少女的呢喃 第三季",
+      "detail": "已看 12 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/55/e2/568244_e64dA.jpg",
+      "url": "https://chii.in/subject/568244",
+      "createdAt": "2026-12-20T13:25:48.000Z"
+    },
+    {
+      "id": 75596800,
+      "action": "追番进度",
+      "title": "药屋少女的呢喃 第三季",
+      "detail": "第 60 话 · 皇弟と羅の姫",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/55/e2/568244_e64dA.jpg",
+      "url": "https://chii.in/subject/568244",
+      "createdAt": "2026-12-20T13:25:43.000Z"
+    },
     {
       "id": "collection-739826-1797512062000",
       "action": "想看",
@@ -38,15 +65,6 @@
       "createdAt": "2026-12-13T14:54:50.000Z"
     },
     {
-      "id": "collection-568244-1797092596000",
-      "action": "在看",
-      "title": "药屋少女的呢喃 第三季",
-      "detail": "已看 11 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/55/e2/568244_e64dA.jpg",
-      "url": "https://chii.in/subject/568244",
-      "createdAt": "2026-12-12T16:23:16.000Z"
-    },
-    {
       "id": 75347680,
       "action": "追番进度",
       "title": "药屋少女的呢喃 第三季",
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/55/e2/568244_e64dA.jpg",
       "url": "https://chii.in/subject/568244",
       "createdAt": "2026-12-12T16:23:16.000Z"
-    },
-    {
-      "id": "collection-738711-1797085552000",
-      "action": "想看",
-      "title": "普通轻音社",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/4e/66/738711_oO55M.jpg",
-      "url": "https://chii.in/subject/738711",
-      "createdAt": "2026-12-12T14:25:52.000Z"
-    },
-    {
-      "id": "collection-665390-1797001751000",
-      "action": "在看",
-      "title": "冰之城墙 第二季",
-      "detail": "已看 11 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
-      "url": "https://chii.in/subject/665390",
-      "createdAt": "2026-12-11T15:09:11.000Z"
     }
   ]
 }
