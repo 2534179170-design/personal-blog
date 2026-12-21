@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-20T20:06:59.068Z",
+  "updatedAt": "2026-12-21T17:56:15.884Z",
   "groups": {
     "all": {
       "total": 1568,
       "completed": 1185,
       "states": {
-        "want": 341,
+        "want": 340,
         "completed": 1185,
-        "doing": 25,
+        "doing": 26,
         "onHold": 4,
         "dropped": 13
       },
@@ -59,9 +59,9 @@
       "total": 1327,
       "completed": 1048,
       "states": {
-        "want": 253,
+        "want": 252,
         "completed": 1048,
-        "doing": 9,
+        "doing": 10,
         "onHold": 4,
         "dropped": 13
       },

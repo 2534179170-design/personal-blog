@@ -1,77 +1,77 @@
 {
-  "updatedAt": "2026-12-20T20:06:36.760Z",
+  "updatedAt": "2026-12-21T17:56:13.879Z",
   "events": [
     {
-      "id": "collection-634210-1797781221000",
-      "action": "看过",
-      "title": "魔法姐妹露露特莉莉 第2部分",
-      "detail": "已看 12 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/44/ed/634210_O7aNK.jpg",
-      "url": "https://chii.in/subject/634210",
-      "createdAt": "2026-12-20T15:40:21.000Z"
-    },
-    {
-      "id": 75602753,
-      "action": "追番进度",
-      "title": "魔法姐妹露露特莉莉 第2部分",
-      "detail": "更新了 12 话",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/44/ed/634210_O7aNK.jpg",
-      "url": "https://chii.in/subject/634210",
-      "createdAt": "2026-12-20T15:39:54.000Z"
-    },
-    {
-      "id": "collection-622288-1797775155000",
-      "action": "看过",
-      "title": "FX战士久留美",
-      "detail": "已看 11 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/d3/99/622288_nmbC3.jpg",
-      "url": "https://chii.in/subject/622288",
-      "createdAt": "2026-12-20T13:59:15.000Z"
-    },
-    {
-      "id": "collection-568244-1797773148000",
-      "action": "看过",
-      "title": "药屋少女的呢喃 第三季",
-      "detail": "已看 12 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/55/e2/568244_e64dA.jpg",
-      "url": "https://chii.in/subject/568244",
-      "createdAt": "2026-12-20T13:25:48.000Z"
-    },
-    {
-      "id": 75596800,
-      "action": "追番进度",
-      "title": "药屋少女的呢喃 第三季",
-      "detail": "第 60 话 · 皇弟と羅の姫",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/55/e2/568244_e64dA.jpg",
-      "url": "https://chii.in/subject/568244",
-      "createdAt": "2026-12-20T13:25:43.000Z"
-    },
-    {
-      "id": "collection-739826-1797512062000",
-      "action": "想看",
-      "title": "星旅少年",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/93/0a/739826_51688.jpg",
-      "url": "https://chii.in/subject/739826",
-      "createdAt": "2026-12-17T12:54:22.000Z"
-    },
-    {
-      "id": "collection-739776-1797487010000",
-      "action": "想看",
-      "title": "窗",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/df/e8/739776_EG935.jpg",
-      "url": "https://chii.in/subject/739776",
-      "createdAt": "2026-12-17T05:56:50.000Z"
-    },
-    {
-      "id": "collection-554779-1797173690000",
+      "id": "collection-1805-1797863974000",
       "action": "在看",
-      "title": "学生会也有洞！",
-      "detail": "已看 10 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg",
-      "url": "https://chii.in/subject/554779",
-      "createdAt": "2026-12-13T14:54:50.000Z"
+      "title": "铳墓",
+      "detail": "已看 3 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-21T14:39:34.000Z"
+    },
+    {
+      "id": 75630603,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 3 话 · RAIN",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-21T14:39:34.000Z"
+    },
+    {
+      "id": 75629655,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 2 话 · YOUNG DOGS",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-21T14:12:15.000Z"
+    },
+    {
+      "id": 75628450,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 1 话 · 黄昏の破壊者",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-21T13:33:00.000Z"
+    },
+    {
+      "id": 75627514,
+      "action": "在看",
+      "title": "铳墓",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-21T12:57:04.000Z"
+    },
+    {
+      "id": "collection-617273-1797855476000",
+      "action": "在看",
+      "title": "Keroro军曹☆",
+      "detail": "已看 12 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/60/14/617273_dhFwZ.jpg",
+      "url": "https://chii.in/subject/617273",
+      "createdAt": "2026-12-21T12:17:56.000Z"
+    },
+    {
+      "id": 75626582,
+      "action": "追番进度",
+      "title": "Keroro军曹☆",
+      "detail": "第 12 话 · 爱，爱为何物／栖息于星星之人",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/60/14/617273_dhFwZ.jpg",
+      "url": "https://chii.in/subject/617273",
+      "createdAt": "2026-12-21T12:17:56.000Z"
+    },
+    {
+      "id": 75626305,
+      "action": "追番进度",
+      "title": "Keroro军曹☆",
+      "detail": "第 11 话 · 颤慄！灵异宇宙大决战／嘓嘓叫的颜料战记",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/60/14/617273_dhFwZ.jpg",
+      "url": "https://chii.in/subject/617273",
+      "createdAt": "2026-12-21T12:03:42.000Z"
     }
   ]
 }
