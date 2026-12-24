@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-23T19:01:46.365Z",
+  "updatedAt": "2026-12-24T11:31:37.134Z",
   "groups": {
     "all": {
-      "total": 1568,
+      "total": 1569,
       "completed": 1186,
       "states": {
-        "want": 340,
+        "want": 341,
         "completed": 1186,
         "doing": 25,
         "onHold": 4,
@@ -83,16 +83,16 @@
       ]
     },
     "game": {
-      "total": 194,
+      "total": 195,
       "completed": 97,
       "states": {
-        "want": 87,
+        "want": 88,
         "completed": 97,
         "doing": 10,
         "onHold": 0,
         "dropped": 0
       },
-      "completionRate": 50,
+      "completionRate": 49.7,
       "average": 7.18,
       "deviation": 1.16,
       "rated": 95,

@@ -1,14 +1,68 @@
 {
-  "updatedAt": "2026-12-23T19:01:28.585Z",
+  "updatedAt": "2026-12-24T11:31:35.756Z",
   "events": [
     {
-      "id": "collection-1805-1798039052000",
+      "id": "collection-1805-1798098955000",
       "action": "在看",
       "title": "铳墓",
-      "detail": "已看 14 集",
+      "detail": "已看 18 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
       "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-23T15:17:32.000Z"
+      "createdAt": "2026-12-24T07:55:55.000Z"
+    },
+    {
+      "id": 75706070,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 18 话 · GRAVE",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-24T07:55:55.000Z"
+    },
+    {
+      "id": 75704961,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 17 话 · MIKA",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-24T07:18:59.000Z"
+    },
+    {
+      "id": 75703805,
+      "action": "更新收藏",
+      "title": "白色相簿2 Visual Enhanced",
+      "detail": "三周目预定",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/a0/37/741274_1E5Gx.jpg",
+      "url": "https://chii.in/subject/741274",
+      "createdAt": "2026-12-24T06:17:26.000Z"
+    },
+    {
+      "id": "collection-741274-1798093043000",
+      "action": "想玩",
+      "title": "白色相簿2 Visual Enhanced",
+      "detail": "三周目预定",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a0/37/741274_1E5Gx.jpg",
+      "url": "https://chii.in/subject/741274",
+      "createdAt": "2026-12-24T06:17:23.000Z"
+    },
+    {
+      "id": 75700107,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 16 话 · LETTER",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-24T03:34:16.000Z"
+    },
+    {
+      "id": 75698697,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 15 话 · HARRY",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-24T02:19:10.000Z"
     },
     {
       "id": 75687743,
@@ -18,60 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
       "url": "https://chii.in/subject/1805",
       "createdAt": "2026-12-23T15:17:32.000Z"
-    },
-    {
-      "id": 75680768,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 13 话 · BETRAYAL",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-23T11:13:25.000Z"
-    },
-    {
-      "id": 75678145,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 12 话 · KIND",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-23T08:32:49.000Z"
-    },
-    {
-      "id": 75677308,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 11 话 · HEAT",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-23T07:33:06.000Z"
-    },
-    {
-      "id": 75672672,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 10 话 · CONFLICT",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-23T03:10:38.000Z"
-    },
-    {
-      "id": "collection-584847-1797992722000",
-      "action": "看过",
-      "title": "弹珠汽水瓶里的千岁同学 第2部分",
-      "detail": "已看 11 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/83/49/584847_5nM0F.jpg",
-      "url": "https://chii.in/subject/584847",
-      "createdAt": "2026-12-23T02:25:22.000Z"
-    },
-    {
-      "id": 75672005,
-      "action": "追番进度",
-      "title": "弹珠汽水瓶里的千岁同学 第2部分",
-      "detail": "第 24 话 · 太阳的笑容",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/83/49/584847_5nM0F.jpg",
-      "url": "https://chii.in/subject/584847",
-      "createdAt": "2026-12-23T02:25:13.000Z"
     }
   ]
 }
