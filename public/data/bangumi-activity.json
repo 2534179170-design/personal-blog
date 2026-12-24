@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-24T11:31:35.756Z",
+  "updatedAt": "2026-12-24T18:46:38.616Z",
   "events": [
     {
-      "id": "collection-1805-1798098955000",
+      "id": "collection-1805-1798117927000",
       "action": "在看",
       "title": "铳墓",
-      "detail": "已看 18 集",
+      "detail": "已看 19 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
       "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-24T07:55:55.000Z"
+      "createdAt": "2026-12-24T13:12:07.000Z"
+    },
+    {
+      "id": 75713223,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 19 话 · SUPERIOR",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-24T13:12:07.000Z"
     },
     {
       "id": 75706070,
@@ -33,7 +42,7 @@
       "action": "更新收藏",
       "title": "白色相簿2 Visual Enhanced",
       "detail": "三周目预定",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/a0/37/741274_1E5Gx.jpg",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/a0/37/741274_7fpc7.jpg",
       "url": "https://chii.in/subject/741274",
       "createdAt": "2026-12-24T06:17:26.000Z"
     },
@@ -42,7 +51,7 @@
       "action": "想玩",
       "title": "白色相簿2 Visual Enhanced",
       "detail": "三周目预定",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a0/37/741274_1E5Gx.jpg",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a0/37/741274_7fpc7.jpg",
       "url": "https://chii.in/subject/741274",
       "createdAt": "2026-12-24T06:17:23.000Z"
     },
@@ -63,15 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
       "url": "https://chii.in/subject/1805",
       "createdAt": "2026-12-24T02:19:10.000Z"
-    },
-    {
-      "id": 75687743,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 14 话 · DIE",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-23T15:17:32.000Z"
     }
   ]
 }
