@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-24T18:46:38.616Z",
+  "updatedAt": "2026-12-25T21:20:23.945Z",
   "events": [
+    {
+      "id": "collection-502499-1798214440000",
+      "action": "在看",
+      "title": "GROTESQQQUE -怪异-",
+      "detail": "已看 2 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/f4/fc/502499_oxoci.jpg",
+      "url": "https://chii.in/subject/502499",
+      "createdAt": "2026-12-25T16:00:40.000Z"
+    },
+    {
+      "id": 75748008,
+      "action": "追番进度",
+      "title": "GROTESQQQUE -怪异-",
+      "detail": "第 2 话 · 夜露死駆★少女",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
+      "url": "https://chii.in/subject/502499",
+      "createdAt": "2026-12-25T16:00:40.000Z"
+    },
+    {
+      "id": 75746381,
+      "action": "追番进度",
+      "title": "GROTESQQQUE -怪异-",
+      "detail": "第 1 话 · エリィアンズ",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
+      "url": "https://chii.in/subject/502499",
+      "createdAt": "2026-12-25T15:02:38.000Z"
+    },
+    {
+      "id": 75738243,
+      "action": "在看",
+      "title": "GROTESQQQUE -怪异-",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
+      "url": "https://chii.in/subject/502499",
+      "createdAt": "2026-12-25T10:11:46.000Z"
+    },
+    {
+      "id": "collection-665390-1798191365000",
+      "action": "看过",
+      "title": "冰之城墙 第二季",
+      "detail": "已看 13 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
+      "url": "https://chii.in/subject/665390",
+      "createdAt": "2026-12-25T09:36:05.000Z"
+    },
+    {
+      "id": 75737369,
+      "action": "追番进度",
+      "title": "冰之城墙 第二季",
+      "detail": "第 27 话 · 融冰",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e4/41/665390_UCHPM.jpg",
+      "url": "https://chii.in/subject/665390",
+      "createdAt": "2026-12-25T09:36:01.000Z"
+    },
     {
       "id": "collection-1805-1798117927000",
       "action": "在看",
@@ -18,60 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
       "url": "https://chii.in/subject/1805",
       "createdAt": "2026-12-24T13:12:07.000Z"
-    },
-    {
-      "id": 75706070,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 18 话 · GRAVE",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-24T07:55:55.000Z"
-    },
-    {
-      "id": 75704961,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 17 话 · MIKA",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-24T07:18:59.000Z"
-    },
-    {
-      "id": 75703805,
-      "action": "更新收藏",
-      "title": "白色相簿2 Visual Enhanced",
-      "detail": "三周目预定",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/a0/37/741274_7fpc7.jpg",
-      "url": "https://chii.in/subject/741274",
-      "createdAt": "2026-12-24T06:17:26.000Z"
-    },
-    {
-      "id": "collection-741274-1798093043000",
-      "action": "想玩",
-      "title": "白色相簿2 Visual Enhanced",
-      "detail": "三周目预定",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a0/37/741274_7fpc7.jpg",
-      "url": "https://chii.in/subject/741274",
-      "createdAt": "2026-12-24T06:17:23.000Z"
-    },
-    {
-      "id": 75700107,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 16 话 · LETTER",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-24T03:34:16.000Z"
-    },
-    {
-      "id": 75698697,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 15 话 · HARRY",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-24T02:19:10.000Z"
     }
   ]
 }
