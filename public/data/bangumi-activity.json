@@ -1,14 +1,41 @@
 {
-  "updatedAt": "2026-12-25T21:20:23.945Z",
+  "updatedAt": "2026-12-26T05:56:54.152Z",
   "events": [
     {
-      "id": "collection-502499-1798214440000",
+      "id": "collection-1805-1798260047000",
       "action": "在看",
+      "title": "铳墓",
+      "detail": "已看 20 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-26T04:40:47.000Z"
+    },
+    {
+      "id": 75759894,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 20 话 · BROTHER",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-26T04:40:47.000Z"
+    },
+    {
+      "id": "collection-502499-1798255765000",
+      "action": "看过",
       "title": "GROTESQQQUE -怪异-",
-      "detail": "已看 2 集",
+      "detail": "已看 3 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/f4/fc/502499_oxoci.jpg",
       "url": "https://chii.in/subject/502499",
-      "createdAt": "2026-12-25T16:00:40.000Z"
+      "createdAt": "2026-12-26T03:29:25.000Z"
+    },
+    {
+      "id": 75758147,
+      "action": "追番进度",
+      "title": "GROTESQQQUE -怪异-",
+      "detail": "第 3 话 · ノクターン～このグロテスクな夜に～",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
+      "url": "https://chii.in/subject/502499",
+      "createdAt": "2026-12-26T03:29:20.000Z"
     },
     {
       "id": 75748008,
@@ -45,33 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
       "url": "https://chii.in/subject/665390",
       "createdAt": "2026-12-25T09:36:05.000Z"
-    },
-    {
-      "id": 75737369,
-      "action": "追番进度",
-      "title": "冰之城墙 第二季",
-      "detail": "第 27 话 · 融冰",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e4/41/665390_UCHPM.jpg",
-      "url": "https://chii.in/subject/665390",
-      "createdAt": "2026-12-25T09:36:01.000Z"
-    },
-    {
-      "id": "collection-1805-1798117927000",
-      "action": "在看",
-      "title": "铳墓",
-      "detail": "已看 19 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-24T13:12:07.000Z"
-    },
-    {
-      "id": 75713223,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 19 话 · SUPERIOR",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-24T13:12:07.000Z"
     }
   ]
 }
