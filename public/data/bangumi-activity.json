@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-26T05:56:54.152Z",
+  "updatedAt": "2026-12-27T05:49:56.372Z",
   "events": [
+    {
+      "id": "collection-718694-1798345474000",
+      "action": "在看",
+      "title": "魂环",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a6/a8/718694_o0TAd.jpg",
+      "url": "https://chii.in/subject/718694",
+      "createdAt": "2026-12-27T04:24:34.000Z"
+    },
+    {
+      "id": "collection-554779-1798333312000",
+      "action": "看过",
+      "title": "学生会也有洞！",
+      "detail": "已看 12 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg",
+      "url": "https://chii.in/subject/554779",
+      "createdAt": "2026-12-27T01:01:52.000Z"
+    },
+    {
+      "id": 75791599,
+      "action": "追番进度",
+      "title": "学生会也有洞！",
+      "detail": "第 12 话 · 欢迎回来！",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/17/c7/554779_oPitO.jpg",
+      "url": "https://chii.in/subject/554779",
+      "createdAt": "2026-12-27T01:01:45.000Z"
+    },
     {
       "id": "collection-1805-1798260047000",
       "action": "在看",
@@ -41,37 +68,10 @@
       "id": 75748008,
       "action": "追番进度",
       "title": "GROTESQQQUE -怪异-",
-      "detail": "第 2 话 · 夜露死駆★少女",
+      "detail": "第 2 话 · 夜露死驱★少女",
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
       "url": "https://chii.in/subject/502499",
       "createdAt": "2026-12-25T16:00:40.000Z"
-    },
-    {
-      "id": 75746381,
-      "action": "追番进度",
-      "title": "GROTESQQQUE -怪异-",
-      "detail": "第 1 话 · エリィアンズ",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
-      "url": "https://chii.in/subject/502499",
-      "createdAt": "2026-12-25T15:02:38.000Z"
-    },
-    {
-      "id": 75738243,
-      "action": "在看",
-      "title": "GROTESQQQUE -怪异-",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
-      "url": "https://chii.in/subject/502499",
-      "createdAt": "2026-12-25T10:11:46.000Z"
-    },
-    {
-      "id": "collection-665390-1798191365000",
-      "action": "看过",
-      "title": "冰之城墙 第二季",
-      "detail": "已看 13 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e4/41/665390_UCHPM.jpg",
-      "url": "https://chii.in/subject/665390",
-      "createdAt": "2026-12-25T09:36:05.000Z"
     }
   ]
 }
