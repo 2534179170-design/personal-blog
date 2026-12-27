@@ -1,77 +1,77 @@
 {
-  "updatedAt": "2026-12-27T05:49:56.372Z",
+  "updatedAt": "2026-12-27T15:22:55.169Z",
   "events": [
     {
-      "id": "collection-718694-1798345474000",
+      "id": "collection-611077-1798380721000",
       "action": "在看",
-      "title": "魂环",
+      "title": "名侦探光之美少女！",
+      "detail": "已看 47 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/9a/85/611077_P5Pi5.jpg",
+      "url": "https://chii.in/subject/611077",
+      "createdAt": "2026-12-27T14:12:01.000Z"
+    },
+    {
+      "id": 75819069,
+      "action": "追番进度",
+      "title": "名侦探光之美少女！",
+      "detail": "第 47 话 · また逢う日まで",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/9a/85/611077_P5Pi5.jpg",
+      "url": "https://chii.in/subject/611077",
+      "createdAt": "2026-12-27T14:12:01.000Z"
+    },
+    {
+      "id": "collection-194165-1798375251000",
+      "action": "看过",
+      "title": "大成建设CM",
+      "detail": "我的评分 4/10",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/40/96/194165_3X5jS.jpg",
+      "url": "https://chii.in/subject/194165",
+      "createdAt": "2026-12-27T12:40:51.000Z"
+    },
+    {
+      "id": "collection-11600-1798374984000",
+      "action": "看过",
+      "title": "遥远的世界",
+      "detail": "我的评分 5/10",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/9a/32/11600_qqwaA.jpg",
+      "url": "https://chii.in/subject/11600",
+      "createdAt": "2026-12-27T12:36:24.000Z"
+    },
+    {
+      "id": "collection-18506-1798374709000",
+      "action": "看过",
+      "title": "笑颜",
+      "detail": "我的评分 6/10",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/94/56/18506_5Prk5.jpg",
+      "url": "https://chii.in/subject/18506",
+      "createdAt": "2026-12-27T12:31:49.000Z"
+    },
+    {
+      "id": 75814604,
+      "action": "在看",
+      "title": "笑颜",
       "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a6/a8/718694_o0TAd.jpg",
-      "url": "https://chii.in/subject/718694",
-      "createdAt": "2026-12-27T04:24:34.000Z"
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/94/56/18506_5Prk5.jpg",
+      "url": "https://chii.in/subject/18506",
+      "createdAt": "2026-12-27T12:31:24.000Z"
     },
     {
-      "id": "collection-554779-1798333312000",
+      "id": "collection-548156-1798374352000",
       "action": "看过",
-      "title": "学生会也有洞！",
+      "title": "青之箱 第二季",
       "detail": "已看 12 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/17/c7/554779_oPitO.jpg",
-      "url": "https://chii.in/subject/554779",
-      "createdAt": "2026-12-27T01:01:52.000Z"
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/f1/6c/548156_L3fC6.jpg",
+      "url": "https://chii.in/subject/548156",
+      "createdAt": "2026-12-27T12:25:52.000Z"
     },
     {
-      "id": 75791599,
+      "id": 75814326,
       "action": "追番进度",
-      "title": "学生会也有洞！",
-      "detail": "第 12 话 · 欢迎回来！",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/17/c7/554779_oPitO.jpg",
-      "url": "https://chii.in/subject/554779",
-      "createdAt": "2026-12-27T01:01:45.000Z"
-    },
-    {
-      "id": "collection-1805-1798260047000",
-      "action": "在看",
-      "title": "铳墓",
-      "detail": "已看 20 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-26T04:40:47.000Z"
-    },
-    {
-      "id": 75759894,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 20 话 · BROTHER",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-26T04:40:47.000Z"
-    },
-    {
-      "id": "collection-502499-1798255765000",
-      "action": "看过",
-      "title": "GROTESQQQUE -怪异-",
-      "detail": "已看 3 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/f4/fc/502499_oxoci.jpg",
-      "url": "https://chii.in/subject/502499",
-      "createdAt": "2026-12-26T03:29:25.000Z"
-    },
-    {
-      "id": 75758147,
-      "action": "追番进度",
-      "title": "GROTESQQQUE -怪异-",
-      "detail": "第 3 话 · ノクターン～このグロテスクな夜に～",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
-      "url": "https://chii.in/subject/502499",
-      "createdAt": "2026-12-26T03:29:20.000Z"
-    },
-    {
-      "id": 75748008,
-      "action": "追番进度",
-      "title": "GROTESQQQUE -怪异-",
-      "detail": "第 2 话 · 夜露死驱★少女",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f4/fc/502499_oxoci.jpg",
-      "url": "https://chii.in/subject/502499",
-      "createdAt": "2026-12-25T16:00:40.000Z"
+      "title": "青之箱 第二季",
+      "detail": "第 37 话 · 私の彼氏は",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f1/6c/548156_L3fC6.jpg",
+      "url": "https://chii.in/subject/548156",
+      "createdAt": "2026-12-27T12:25:49.000Z"
     }
   ]
 }
