@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-27T15:22:55.169Z",
+  "updatedAt": "2026-12-27T20:41:27.013Z",
   "events": [
+    {
+      "id": "collection-1805-1798385960000",
+      "action": "在看",
+      "title": "铳墓",
+      "detail": "已看 21 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-27T15:39:20.000Z"
+    },
+    {
+      "id": 75823607,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 21 话 · DUTY",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-27T15:39:20.000Z"
+    },
     {
       "id": "collection-611077-1798380721000",
       "action": "在看",
@@ -54,24 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/94/56/18506_5Prk5.jpg",
       "url": "https://chii.in/subject/18506",
       "createdAt": "2026-12-27T12:31:24.000Z"
-    },
-    {
-      "id": "collection-548156-1798374352000",
-      "action": "看过",
-      "title": "青之箱 第二季",
-      "detail": "已看 12 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/f1/6c/548156_L3fC6.jpg",
-      "url": "https://chii.in/subject/548156",
-      "createdAt": "2026-12-27T12:25:52.000Z"
-    },
-    {
-      "id": 75814326,
-      "action": "追番进度",
-      "title": "青之箱 第二季",
-      "detail": "第 37 话 · 私の彼氏は",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/f1/6c/548156_L3fC6.jpg",
-      "url": "https://chii.in/subject/548156",
-      "createdAt": "2026-12-27T12:25:49.000Z"
     }
   ]
 }
