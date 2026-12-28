@@ -1,14 +1,23 @@
 {
-  "updatedAt": "2026-12-27T20:41:27.013Z",
+  "updatedAt": "2026-12-28T06:41:57.452Z",
   "events": [
     {
-      "id": "collection-1805-1798385960000",
+      "id": "collection-1805-1798438278000",
       "action": "在看",
       "title": "铳墓",
-      "detail": "已看 21 集",
+      "detail": "已看 23 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
       "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-27T15:39:20.000Z"
+      "createdAt": "2026-12-28T06:11:18.000Z"
+    },
+    {
+      "id": 75840398,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "更新了 23 话",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-28T06:11:18.000Z"
     },
     {
       "id": 75823607,
@@ -63,15 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/94/56/18506_5Prk5.jpg",
       "url": "https://chii.in/subject/18506",
       "createdAt": "2026-12-27T12:31:49.000Z"
-    },
-    {
-      "id": 75814604,
-      "action": "在看",
-      "title": "笑颜",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/94/56/18506_5Prk5.jpg",
-      "url": "https://chii.in/subject/18506",
-      "createdAt": "2026-12-27T12:31:24.000Z"
     }
   ]
 }
