@@ -1,14 +1,68 @@
 {
-  "updatedAt": "2026-12-28T06:41:57.452Z",
+  "updatedAt": "2026-12-28T19:05:10.381Z",
   "events": [
     {
-      "id": "collection-1805-1798438278000",
+      "id": "collection-37295-1798475416000",
       "action": "在看",
+      "title": "银河漂流VIFAM",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2026-12-28T16:30:16.000Z"
+    },
+    {
+      "id": "collection-1805-1798473057000",
+      "action": "看过",
       "title": "铳墓",
-      "detail": "已看 23 集",
+      "detail": "7+，字里行间充满着意难平与遗憾的残缺。即是这段故事，也是作为一部作品本身而言。ED中左轮旁那张摆放着褶皱的老照片，哈利与布兰登桀骜不驯的合照，每当回忆起朝阳下二人为尽梦想与野心的狂奔，都让我难以忘怀",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/7f/fd/1805_7wZPX.jpg",
       "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-28T06:11:18.000Z"
+      "createdAt": "2026-12-28T15:50:57.000Z"
+    },
+    {
+      "id": 75854513,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 26 话 · 破壊者たちの黄昏",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-28T14:13:55.000Z"
+    },
+    {
+      "id": "collection-742547-1798463773000",
+      "action": "想看",
+      "title": "NEXT GRIDMAN PROJECT",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/32/7b/742547_w7z9T.jpg",
+      "url": "https://chii.in/subject/742547",
+      "createdAt": "2026-12-28T13:16:13.000Z"
+    },
+    {
+      "id": 75852115,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 25 话 · THEN",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-28T13:15:20.000Z"
+    },
+    {
+      "id": 75850069,
+      "action": "追番进度",
+      "title": "铳墓",
+      "detail": "第 24 话 · LAST BULLET",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
+      "url": "https://chii.in/subject/1805",
+      "createdAt": "2026-12-28T12:17:46.000Z"
+    },
+    {
+      "id": "collection-618472-1798453715000",
+      "action": "想看",
+      "title": "琉璃龙龙",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/b1/9b/618472_JKMg3.jpg",
+      "url": "https://chii.in/subject/618472",
+      "createdAt": "2026-12-28T10:28:35.000Z"
     },
     {
       "id": 75840398,
@@ -18,60 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
       "url": "https://chii.in/subject/1805",
       "createdAt": "2026-12-28T06:11:18.000Z"
-    },
-    {
-      "id": 75823607,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 21 话 · DUTY",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-27T15:39:20.000Z"
-    },
-    {
-      "id": "collection-611077-1798380721000",
-      "action": "在看",
-      "title": "名侦探光之美少女！",
-      "detail": "已看 47 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/9a/85/611077_P5Pi5.jpg",
-      "url": "https://chii.in/subject/611077",
-      "createdAt": "2026-12-27T14:12:01.000Z"
-    },
-    {
-      "id": 75819069,
-      "action": "追番进度",
-      "title": "名侦探光之美少女！",
-      "detail": "第 47 话 · また逢う日まで",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/9a/85/611077_P5Pi5.jpg",
-      "url": "https://chii.in/subject/611077",
-      "createdAt": "2026-12-27T14:12:01.000Z"
-    },
-    {
-      "id": "collection-194165-1798375251000",
-      "action": "看过",
-      "title": "大成建设CM",
-      "detail": "我的评分 4/10",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/40/96/194165_3X5jS.jpg",
-      "url": "https://chii.in/subject/194165",
-      "createdAt": "2026-12-27T12:40:51.000Z"
-    },
-    {
-      "id": "collection-11600-1798374984000",
-      "action": "看过",
-      "title": "遥远的世界",
-      "detail": "我的评分 5/10",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/9a/32/11600_qqwaA.jpg",
-      "url": "https://chii.in/subject/11600",
-      "createdAt": "2026-12-27T12:36:24.000Z"
-    },
-    {
-      "id": "collection-18506-1798374709000",
-      "action": "看过",
-      "title": "笑颜",
-      "detail": "我的评分 6/10",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/94/56/18506_5Prk5.jpg",
-      "url": "https://chii.in/subject/18506",
-      "createdAt": "2026-12-27T12:31:49.000Z"
     }
   ]
 }
