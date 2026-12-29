@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-28T19:05:10.381Z",
+  "updatedAt": "2026-12-29T12:36:56.732Z",
   "events": [
+    {
+      "id": "collection-718694-1798537285000",
+      "action": "在看",
+      "title": "魂环",
+      "detail": "已看 3 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a6/a8/718694_o0TAd.jpg",
+      "url": "https://chii.in/subject/718694",
+      "createdAt": "2026-12-29T09:41:25.000Z"
+    },
+    {
+      "id": 75878356,
+      "action": "追番进度",
+      "title": "魂环",
+      "detail": "第 3 话 · 3輪目",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/a6/a8/718694_o0TAd.jpg",
+      "url": "https://chii.in/subject/718694",
+      "createdAt": "2026-12-29T09:41:25.000Z"
+    },
+    {
+      "id": 75876746,
+      "action": "追番进度",
+      "title": "魂环",
+      "detail": "第 2 话 · 2輪目",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/a6/a8/718694_o0TAd.jpg",
+      "url": "https://chii.in/subject/718694",
+      "createdAt": "2026-12-29T08:28:59.000Z"
+    },
+    {
+      "id": 75871409,
+      "action": "追番进度",
+      "title": "魂环",
+      "detail": "第 1 话 · 1輪目",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/a6/a8/718694_o0TAd.jpg",
+      "url": "https://chii.in/subject/718694",
+      "createdAt": "2026-12-29T04:23:19.000Z"
+    },
     {
       "id": "collection-37295-1798475416000",
       "action": "在看",
@@ -36,42 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/32/7b/742547_w7z9T.jpg",
       "url": "https://chii.in/subject/742547",
       "createdAt": "2026-12-28T13:16:13.000Z"
-    },
-    {
-      "id": 75852115,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 25 话 · THEN",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-28T13:15:20.000Z"
-    },
-    {
-      "id": 75850069,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "第 24 话 · LAST BULLET",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-28T12:17:46.000Z"
-    },
-    {
-      "id": "collection-618472-1798453715000",
-      "action": "想看",
-      "title": "琉璃龙龙",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/b1/9b/618472_JKMg3.jpg",
-      "url": "https://chii.in/subject/618472",
-      "createdAt": "2026-12-28T10:28:35.000Z"
-    },
-    {
-      "id": 75840398,
-      "action": "追番进度",
-      "title": "铳墓",
-      "detail": "更新了 23 话",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/7f/fd/1805_7wZPX.jpg",
-      "url": "https://chii.in/subject/1805",
-      "createdAt": "2026-12-28T06:11:18.000Z"
     }
   ]
 }
