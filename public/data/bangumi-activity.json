@@ -1,77 +1,77 @@
 {
-  "updatedAt": "2026-12-29T22:14:12.958Z",
+  "updatedAt": "2026-12-30T17:46:10.517Z",
   "events": [
     {
-      "id": "collection-105255-1798569670000",
+      "id": "collection-661692-1798652479000",
       "action": "在看",
+      "title": "愚者之夜",
+      "detail": "已看 1 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/98/2b/661692_pb2g9.jpg",
+      "url": "https://chii.in/subject/661692",
+      "createdAt": "2026-12-30T17:41:19.000Z"
+    },
+    {
+      "id": 75920436,
+      "action": "追番进度",
+      "title": "愚者之夜",
+      "detail": "第 1 话 · 彼岸花",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
+      "url": "https://chii.in/subject/661692",
+      "createdAt": "2026-12-30T17:41:19.000Z"
+    },
+    {
+      "id": "collection-217285-1798645319000",
+      "action": "看过",
+      "title": "希德尼娅的骑士：织爱之星",
+      "detail": "已看 1 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/b7/75/217285_tE3D1.jpg",
+      "url": "https://chii.in/subject/217285",
+      "createdAt": "2026-12-30T15:41:59.000Z"
+    },
+    {
+      "id": 75916679,
+      "action": "追番进度",
+      "title": "希德尼娅的骑士：织爱之星",
+      "detail": "第 1 话 · 希德尼娅的骑士 编织爱的行星",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/b7/75/217285_tE3D1.jpg",
+      "url": "https://chii.in/subject/217285",
+      "createdAt": "2026-12-30T15:41:52.000Z"
+    },
+    {
+      "id": "collection-105255-1798635296000",
+      "action": "看过",
       "title": "希德尼娅的骑士 第九惑星战役",
-      "detail": "已看 6 集",
+      "detail": "已看 11 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e8/a6/105255_Ldl25.jpg",
       "url": "https://chii.in/subject/105255",
-      "createdAt": "2026-12-29T18:41:10.000Z"
+      "createdAt": "2026-12-30T12:54:56.000Z"
     },
     {
-      "id": 75893875,
+      "id": 75908212,
       "action": "追番进度",
       "title": "希德尼娅的骑士 第九惑星战役",
-      "detail": "第 6 话 · 启动",
+      "detail": "更新了 11 话",
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e8/a6/105255_Ldl25.jpg",
       "url": "https://chii.in/subject/105255",
-      "createdAt": "2026-12-29T18:41:10.000Z"
+      "createdAt": "2026-12-30T11:00:00.000Z"
     },
     {
-      "id": "collection-290368-1798565966000",
-      "action": "想玩",
-      "title": "僵尸×道士",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/24/54/290368_8f8R6.jpg",
-      "url": "https://chii.in/subject/290368",
-      "createdAt": "2026-12-29T17:39:26.000Z"
-    },
-    {
-      "id": 75892633,
-      "action": "更新收藏",
-      "title": "僵尸×道士",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/24/54/290368_8f8R6.jpg",
-      "url": "https://chii.in/subject/290368",
-      "createdAt": "2026-12-29T17:39:26.000Z"
-    },
-    {
-      "id": 75892494,
+      "id": 75902423,
       "action": "追番进度",
       "title": "希德尼娅的骑士 第九惑星战役",
-      "detail": "第 5 话 · 愿望",
+      "detail": "第 8 话 · 再会",
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e8/a6/105255_Ldl25.jpg",
       "url": "https://chii.in/subject/105255",
-      "createdAt": "2026-12-29T17:32:39.000Z"
+      "createdAt": "2026-12-30T06:37:40.000Z"
     },
     {
-      "id": 75892125,
+      "id": 75902122,
       "action": "追番进度",
       "title": "希德尼娅的骑士 第九惑星战役",
-      "detail": "第 4 话 · 激昂",
+      "detail": "第 7 话 · 鸣动",
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e8/a6/105255_Ldl25.jpg",
       "url": "https://chii.in/subject/105255",
-      "createdAt": "2026-12-29T17:17:26.000Z"
-    },
-    {
-      "id": "collection-718694-1798562797000",
-      "action": "在看",
-      "title": "魂环",
-      "detail": "已看 7 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/a6/a8/718694_o0TAd.jpg",
-      "url": "https://chii.in/subject/718694",
-      "createdAt": "2026-12-29T16:46:37.000Z"
-    },
-    {
-      "id": 75891191,
-      "action": "追番进度",
-      "title": "魂环",
-      "detail": "第 7 话 · 7輪目",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/a6/a8/718694_o0TAd.jpg",
-      "url": "https://chii.in/subject/718694",
-      "createdAt": "2026-12-29T16:46:37.000Z"
+      "createdAt": "2026-12-30T06:21:27.000Z"
     }
   ]
 }
