@@ -1,14 +1,59 @@
 {
-  "updatedAt": "2026-12-31T06:27:26.966Z",
+  "updatedAt": "2026-12-31T16:26:43.118Z",
   "events": [
     {
-      "id": "collection-661692-1798693033000",
+      "id": "collection-567936-1798725901000",
       "action": "在看",
+      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/2d/00/567936_vPsvZ.jpg",
+      "url": "https://chii.in/subject/567936",
+      "createdAt": "2026-12-31T14:05:01.000Z"
+    },
+    {
+      "id": "collection-8122-1798725284000",
+      "action": "看过",
+      "title": "新子与千年魔法",
+      "detail": "我的评分 7/10",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e9/50/8122_l21A2.jpg",
+      "url": "https://chii.in/subject/8122",
+      "createdAt": "2026-12-31T13:54:44.000Z"
+    },
+    {
+      "id": 75937573,
+      "action": "在看",
+      "title": "新子与千年魔法",
+      "detail": "",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e9/50/8122_l21A2.jpg",
+      "url": "https://chii.in/subject/8122",
+      "createdAt": "2026-12-31T11:42:23.000Z"
+    },
+    {
+      "id": "collection-661692-1798710640000",
+      "action": "看过",
       "title": "愚者之夜",
-      "detail": "已看 7 集",
+      "detail": "已看 12 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/98/2b/661692_pb2g9.jpg",
       "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-31T04:57:13.000Z"
+      "createdAt": "2026-12-31T09:50:40.000Z"
+    },
+    {
+      "id": 75935180,
+      "action": "追番进度",
+      "title": "愚者之夜",
+      "detail": "更新了 12 话",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
+      "url": "https://chii.in/subject/661692",
+      "createdAt": "2026-12-31T09:50:37.000Z"
+    },
+    {
+      "id": 75931636,
+      "action": "追番进度",
+      "title": "愚者之夜",
+      "detail": "更新了 10 话",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
+      "url": "https://chii.in/subject/661692",
+      "createdAt": "2026-12-31T07:29:07.000Z"
     },
     {
       "id": 75928559,
@@ -27,51 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
       "url": "https://chii.in/subject/661692",
       "createdAt": "2026-12-31T04:13:51.000Z"
-    },
-    {
-      "id": 75922774,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "第 5 话 · 嘴叶钩藤",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-30T20:00:02.000Z"
-    },
-    {
-      "id": 75922104,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "第 4 话 · 莲花",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-30T19:05:58.000Z"
-    },
-    {
-      "id": 75921773,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "第 3 话 · 麦门冬",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-30T18:44:18.000Z"
-    },
-    {
-      "id": 75921037,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "第 2 话 · 白檀",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-30T18:07:06.000Z"
-    },
-    {
-      "id": 75920436,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "第 1 话 · 彼岸花",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-30T17:41:19.000Z"
     }
   ]
 }
