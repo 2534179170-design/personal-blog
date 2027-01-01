@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-31T16:26:43.118Z",
+  "updatedAt": "2027-01-01T01:25:20.377Z",
   "events": [
     {
-      "id": "collection-567936-1798725901000",
+      "id": "collection-195331-1798765327000",
+      "action": "看过",
+      "title": "アマナツ",
+      "detail": "我的评分 4/10",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/0b/b2/195331_VvPqO.jpg",
+      "url": "https://chii.in/subject/195331",
+      "createdAt": "2027-01-01T01:02:07.000Z"
+    },
+    {
+      "id": "collection-567936-1798742597000",
+      "action": "看过",
+      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
+      "detail": "已看 2 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/2d/00/567936_vPsvZ.jpg",
+      "url": "https://chii.in/subject/567936",
+      "createdAt": "2026-12-31T18:43:17.000Z"
+    },
+    {
+      "id": 75950032,
+      "action": "追番进度",
+      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
+      "detail": "第 2 话 · 火怜逢我 其二",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
+      "url": "https://chii.in/subject/567936",
+      "createdAt": "2026-12-31T18:43:14.000Z"
+    },
+    {
+      "id": 75949100,
+      "action": "追番进度",
+      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
+      "detail": "第 1 话 · 火怜逢我 其一",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
+      "url": "https://chii.in/subject/567936",
+      "createdAt": "2026-12-31T18:00:18.000Z"
+    },
+    {
+      "id": 75941054,
       "action": "在看",
       "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
       "detail": "",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/2d/00/567936_vPsvZ.jpg",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
       "url": "https://chii.in/subject/567936",
       "createdAt": "2026-12-31T14:05:01.000Z"
     },
@@ -36,42 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/98/2b/661692_pb2g9.jpg",
       "url": "https://chii.in/subject/661692",
       "createdAt": "2026-12-31T09:50:40.000Z"
-    },
-    {
-      "id": 75935180,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "更新了 12 话",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-31T09:50:37.000Z"
-    },
-    {
-      "id": 75931636,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "更新了 10 话",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-31T07:29:07.000Z"
-    },
-    {
-      "id": 75928559,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "第 7 话 · 勿忘草",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-31T04:57:13.000Z"
-    },
-    {
-      "id": 75927810,
-      "action": "追番进度",
-      "title": "愚者之夜",
-      "detail": "第 6 话 · 银莲花",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-31T04:13:51.000Z"
     }
   ]
 }

@@ -1,28 +1,28 @@
 {
-  "updatedAt": "2026-12-31T16:26:44.458Z",
+  "updatedAt": "2027-01-01T01:25:22.189Z",
   "groups": {
     "all": {
-      "total": 1576,
-      "completed": 1198,
+      "total": 1577,
+      "completed": 1200,
       "states": {
         "want": 340,
-        "completed": 1198,
-        "doing": 21,
+        "completed": 1200,
+        "doing": 20,
         "onHold": 4,
         "dropped": 13
       },
-      "completionRate": 76,
+      "completionRate": 76.1,
       "average": 6.09,
       "deviation": 1.5,
-      "rated": 1010,
+      "rated": 1012,
       "histogram": [
         7,
         37,
         124,
         244,
-        277,
+        278,
         151,
-        136,
+        137,
         24,
         8,
         2
@@ -56,27 +56,27 @@
       ]
     },
     "anime": {
-      "total": 1333,
-      "completed": 1061,
+      "total": 1334,
+      "completed": 1063,
       "states": {
         "want": 250,
-        "completed": 1061,
-        "doing": 5,
+        "completed": 1063,
+        "doing": 4,
         "onHold": 4,
         "dropped": 13
       },
-      "completionRate": 79.6,
+      "completionRate": 79.7,
       "average": 5.98,
       "deviation": 1.48,
-      "rated": 913,
+      "rated": 915,
       "histogram": [
         6,
         23,
         104,
         212,
-        252,
+        253,
         148,
-        135,
+        136,
         23,
         8,
         2
