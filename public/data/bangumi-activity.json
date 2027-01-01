@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2027-01-01T01:25:20.377Z",
+  "updatedAt": "2027-01-01T22:17:27.786Z",
   "events": [
+    {
+      "id": "collection-37295-1798819273000",
+      "action": "在看",
+      "title": "银河漂流VIFAM",
+      "detail": "已看 2 集",
+      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-01T16:01:13.000Z"
+    },
+    {
+      "id": 75976726,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 2 话 · 緊急発進! 傷だらけの練習艦ジェイナス",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-01T16:01:13.000Z"
+    },
+    {
+      "id": 75974843,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 1 话 · 異星人来襲! 開拓星から全員脱出せよ!",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-01T15:13:49.000Z"
+    },
     {
       "id": "collection-195331-1798765327000",
       "action": "看过",
@@ -13,7 +40,7 @@
     {
       "id": "collection-567936-1798742597000",
       "action": "看过",
-      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
+      "title": "物语系列 外传季&怪物季 业物语 火怜逢我",
       "detail": "已看 2 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/2d/00/567936_vPsvZ.jpg",
       "url": "https://chii.in/subject/567936",
@@ -22,7 +49,7 @@
     {
       "id": 75950032,
       "action": "追番进度",
-      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
+      "title": "物语系列 外传季&怪物季 业物语 火怜逢我",
       "detail": "第 2 话 · 火怜逢我 其二",
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
       "url": "https://chii.in/subject/567936",
@@ -31,7 +58,7 @@
     {
       "id": 75949100,
       "action": "追番进度",
-      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
+      "title": "物语系列 外传季&怪物季 业物语 火怜逢我",
       "detail": "第 1 话 · 火怜逢我 其一",
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
       "url": "https://chii.in/subject/567936",
@@ -40,38 +67,11 @@
     {
       "id": 75941054,
       "action": "在看",
-      "title": "物语系列 外传季&怪物季：业物语 火怜逢我",
+      "title": "物语系列 外传季&怪物季 业物语 火怜逢我",
       "detail": "",
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
       "url": "https://chii.in/subject/567936",
       "createdAt": "2026-12-31T14:05:01.000Z"
-    },
-    {
-      "id": "collection-8122-1798725284000",
-      "action": "看过",
-      "title": "新子与千年魔法",
-      "detail": "我的评分 7/10",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/e9/50/8122_l21A2.jpg",
-      "url": "https://chii.in/subject/8122",
-      "createdAt": "2026-12-31T13:54:44.000Z"
-    },
-    {
-      "id": 75937573,
-      "action": "在看",
-      "title": "新子与千年魔法",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/e9/50/8122_l21A2.jpg",
-      "url": "https://chii.in/subject/8122",
-      "createdAt": "2026-12-31T11:42:23.000Z"
-    },
-    {
-      "id": "collection-661692-1798710640000",
-      "action": "看过",
-      "title": "愚者之夜",
-      "detail": "已看 12 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/98/2b/661692_pb2g9.jpg",
-      "url": "https://chii.in/subject/661692",
-      "createdAt": "2026-12-31T09:50:40.000Z"
     }
   ]
 }
