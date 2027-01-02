@@ -1,14 +1,50 @@
 {
-  "updatedAt": "2027-01-01T22:17:27.786Z",
+  "updatedAt": "2027-01-02T06:25:18.918Z",
   "events": [
     {
-      "id": "collection-37295-1798819273000",
+      "id": "collection-37295-1798864394000",
       "action": "在看",
       "title": "银河漂流VIFAM",
-      "detail": "已看 2 集",
+      "detail": "已看 4 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/bd/59/37295_400in.jpg",
       "url": "https://chii.in/subject/37295",
-      "createdAt": "2027-01-01T16:01:13.000Z"
+      "createdAt": "2027-01-02T04:33:14.000Z"
+    },
+    {
+      "id": 75990606,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 4 话 · ベルウィック軌道へ! 地上基地応答なし",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-02T04:33:14.000Z"
+    },
+    {
+      "id": 75989645,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 3 话 · 生存確率0.29%! 絶望への挑戦!",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-02T03:51:52.000Z"
+    },
+    {
+      "id": 75987390,
+      "action": "收藏目录",
+      "title": "私选作品集2026ver.",
+      "detail": "",
+      "cover": "",
+      "url": "https://chii.in/index/108202",
+      "createdAt": "2027-01-02T01:59:18.000Z"
+    },
+    {
+      "id": 75987358,
+      "action": "收藏目录",
+      "title": "2026年金唐獎頒獎典禮",
+      "detail": "",
+      "cover": "",
+      "url": "https://chii.in/index/108205",
+      "createdAt": "2027-01-02T01:57:16.000Z"
     },
     {
       "id": 75976726,
@@ -36,42 +72,6 @@
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/0b/b2/195331_VvPqO.jpg",
       "url": "https://chii.in/subject/195331",
       "createdAt": "2027-01-01T01:02:07.000Z"
-    },
-    {
-      "id": "collection-567936-1798742597000",
-      "action": "看过",
-      "title": "物语系列 外传季&怪物季 业物语 火怜逢我",
-      "detail": "已看 2 集",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/2d/00/567936_vPsvZ.jpg",
-      "url": "https://chii.in/subject/567936",
-      "createdAt": "2026-12-31T18:43:17.000Z"
-    },
-    {
-      "id": 75950032,
-      "action": "追番进度",
-      "title": "物语系列 外传季&怪物季 业物语 火怜逢我",
-      "detail": "第 2 话 · 火怜逢我 其二",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
-      "url": "https://chii.in/subject/567936",
-      "createdAt": "2026-12-31T18:43:14.000Z"
-    },
-    {
-      "id": 75949100,
-      "action": "追番进度",
-      "title": "物语系列 外传季&怪物季 业物语 火怜逢我",
-      "detail": "第 1 话 · 火怜逢我 其一",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
-      "url": "https://chii.in/subject/567936",
-      "createdAt": "2026-12-31T18:00:18.000Z"
-    },
-    {
-      "id": 75941054,
-      "action": "在看",
-      "title": "物语系列 外传季&怪物季 业物语 火怜逢我",
-      "detail": "",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/2d/00/567936_vPsvZ.jpg",
-      "url": "https://chii.in/subject/567936",
-      "createdAt": "2026-12-31T14:05:01.000Z"
     }
   ]
 }
