@@ -1,14 +1,68 @@
 {
-  "updatedAt": "2027-01-02T06:25:18.918Z",
+  "updatedAt": "2027-01-02T15:22:20.911Z",
   "events": [
     {
-      "id": "collection-37295-1798864394000",
+      "id": "collection-37295-1798902880000",
       "action": "在看",
       "title": "银河漂流VIFAM",
-      "detail": "已看 4 集",
+      "detail": "已看 9 集",
       "cover": "https://lain.bgm.tv/r/200/pic/cover/l/bd/59/37295_400in.jpg",
       "url": "https://chii.in/subject/37295",
-      "createdAt": "2027-01-02T04:33:14.000Z"
+      "createdAt": "2027-01-02T15:14:40.000Z"
+    },
+    {
+      "id": 76012273,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 9 话 · 雷鳴の中の敵襲・僕達だけで戦うんだ!",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-02T15:14:40.000Z"
+    },
+    {
+      "id": 76008946,
+      "action": "收藏目录",
+      "title": "「話数単位で選ぶ、2026年TVアニメ10選」投票集計",
+      "detail": "",
+      "cover": "",
+      "url": "https://chii.in/index/108276",
+      "createdAt": "2027-01-02T14:00:54.000Z"
+    },
+    {
+      "id": 76006456,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 8 话 · 高ゲタ作戦!? 小さな戦士の出撃だ!",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-02T12:56:32.000Z"
+    },
+    {
+      "id": 76004948,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 7 话 · 孤立した14人・異星人飛行物体襲来!",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-02T12:15:14.000Z"
+    },
+    {
+      "id": 76002177,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 6 话 · 博士をさがせ! 異星人との遭遇",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-02T11:01:28.000Z"
+    },
+    {
+      "id": 76000798,
+      "action": "追番进度",
+      "title": "银河漂流VIFAM",
+      "detail": "第 5 话 · 憧れの操縦席（コックピット）・ラウンドバーニアン始動",
+      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
+      "url": "https://chii.in/subject/37295",
+      "createdAt": "2027-01-02T10:07:46.000Z"
     },
     {
       "id": 75990606,
@@ -18,60 +72,6 @@
       "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
       "url": "https://chii.in/subject/37295",
       "createdAt": "2027-01-02T04:33:14.000Z"
-    },
-    {
-      "id": 75989645,
-      "action": "追番进度",
-      "title": "银河漂流VIFAM",
-      "detail": "第 3 话 · 生存確率0.29%! 絶望への挑戦!",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
-      "url": "https://chii.in/subject/37295",
-      "createdAt": "2027-01-02T03:51:52.000Z"
-    },
-    {
-      "id": 75987390,
-      "action": "收藏目录",
-      "title": "私选作品集2026ver.",
-      "detail": "",
-      "cover": "",
-      "url": "https://chii.in/index/108202",
-      "createdAt": "2027-01-02T01:59:18.000Z"
-    },
-    {
-      "id": 75987358,
-      "action": "收藏目录",
-      "title": "2026年金唐獎頒獎典禮",
-      "detail": "",
-      "cover": "",
-      "url": "https://chii.in/index/108205",
-      "createdAt": "2027-01-02T01:57:16.000Z"
-    },
-    {
-      "id": 75976726,
-      "action": "追番进度",
-      "title": "银河漂流VIFAM",
-      "detail": "第 2 话 · 緊急発進! 傷だらけの練習艦ジェイナス",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
-      "url": "https://chii.in/subject/37295",
-      "createdAt": "2027-01-01T16:01:13.000Z"
-    },
-    {
-      "id": 75974843,
-      "action": "追番进度",
-      "title": "银河漂流VIFAM",
-      "detail": "第 1 话 · 異星人来襲! 開拓星から全員脱出せよ!",
-      "cover": "https://lain.bgm.tv/r/100/pic/cover/l/bd/59/37295_400in.jpg",
-      "url": "https://chii.in/subject/37295",
-      "createdAt": "2027-01-01T15:13:49.000Z"
-    },
-    {
-      "id": "collection-195331-1798765327000",
-      "action": "看过",
-      "title": "アマナツ",
-      "detail": "我的评分 4/10",
-      "cover": "https://lain.bgm.tv/r/200/pic/cover/l/0b/b2/195331_VvPqO.jpg",
-      "url": "https://chii.in/subject/195331",
-      "createdAt": "2027-01-01T01:02:07.000Z"
     }
   ]
 }
